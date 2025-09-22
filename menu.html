@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Menu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    }
+    header {
+      background: #ff6347;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      margin: 0 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .menu {
+      padding: 30px;
+      text-align: center;
+    }
+    .menu h2 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #333;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+    .menu-item {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+    .menu-item img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .menu-item h3 {
+      margin: 10px 0 5px;
+      color: #ff6347;
+    }
+    .menu-item p {
+      font-size: 15px;
+      margin: 5px 0;
+      color: #444;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 15px;
+      background: #ff6347;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e5533d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Foodie</h1>
+    <nav>
+      <a href="menu.html">Browse Menu</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="menu">
+    <h2>Our Delicious Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/200x150/?pizza" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>$12.99</p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/200x150/?burger" alt="Burger">
+        <h3>Burger</h3>
+        <p>$8.99</p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/200x150/?pasta" alt="Pasta">
+        <h3>Pasta</h3>
+        <p>$10.99</p>
+        <a href="cart.html" class="btn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

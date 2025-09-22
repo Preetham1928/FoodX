@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Cart</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    }
+    header {
+      background: #ff6347;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      margin: 0 12px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .cart {
+      padding: 30px;
+    }
+    .cart h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 15px;
+      text-align: center;
+    }
+    th {
+      background: #ff6347;
+      color: white;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+    .total {
+      text-align: right;
+      font-size: 20px;
+      margin-top: 20px;
+      color: #ff6347;
+    }
+    .checkout {
+      display: block;
+      margin: 25px auto;
+      padding: 14px 25px;
+      background: #ff6347;
+      border: none;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .checkout:hover {
+      background: #e5533d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Foodie</h1>
+    <nav>
+      <a href="menu.html">Browse Menu</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="cart">
+    <h2>Your Cart</h2>
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Qty</th>
+        <th>Total</th>
+      </tr>
+      <tr>
+        <td>Pizza</td>
+        <td>$12.99</td>
+        <td>1</td>
+        <td>$12.99</td>
+      </tr>
+      <tr>
+        <td>Burger</td>
+        <td>$8.99</td>
+        <td>2</td>
+        <td>$17.98</td>
+      </tr>
+    </table>
+    <h3 class="total">Grand Total: $30.97</h3>
+    <button class="checkout">Proceed to Checkout</button>
+  </section>
+</body>
+</html>
